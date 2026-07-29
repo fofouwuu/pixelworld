@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Información y formulario de contacto de la tienda tecnológica PixelWorld."
+    >
+
+    <meta
+        name="author"
+        content="PixelWorld"
+    >
+
+    <title>Contacto |PixelWorld</title>
+
+    <link
+        rel="stylesheet"
+        href="estilos.css"
+    >
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+            <a
+                href="index.html"
+                class="marca"
+                aria-label="Ir a la página de inicio"
+            >
+
+                <img
+                    src="logopixel.jpg"
+                    alt="Logo de la empresa NeoTech"
+                    class="logo"
+                >
+
+                <span class="nombre-empresa">
+                    NeoTech
+                </span>
+
+            </a>
+
+            <nav
+                class="navegacion"
+                aria-label="Navegación principal"
+            >
+
+                <ul class="menu">
+
+                    <li>
+                        <a href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="productos.html">
+                            Productos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="pedidos.html">
+                            Pedidos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="clientes.html">
+                            Clientes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="contacto.html"
+                            class="activo"
+                        >
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="encabezado-pagina">
+
+            <div class="contenedor">
+
+                <article>
+
+                    <p class="subtitulo">
+                        Atención al cliente
+                    </p>
+
+                    <h1>Contáctanos</h1>
+
+                    <p>
+                        Comunícate con nuestro equipo para resolver consultas
+                        sobre productos, pedidos y servicios.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="seccion seccion-contacto">
+
+            <div class="contenedor">
+
+                <div class="distribucion-contacto">
+
+                    <section class="informacion-contacto">
+
+                        <div class="titulo-seccion">
+
+                            <p class="subtitulo">
+                                Información general
+                            </p>
+
+                            <h2>Datos de la empresa</h2>
+
+                        </div>
+
+                        <article class="tarjeta-contacto">
+
+                            <h3>Dirección</h3>
+
+                            <address>
+                                Cañas, Guanacaste,
+                                Costa Rica.
+                            </address>
+
+                        </article>
+
+                        <article class="tarjeta-contacto">
+
+                            <h3>Número de teléfono</h3>
+
+                            <p>
+                                <a href="tel:+50622222222">
+                                    8754-2637
+                                </a>
+                            </p>
+
+                        </article>
+
+                        <article class="tarjeta-contacto">
+
+                            <h3>Correo electrónico</h3>
+
+                            <p>
+                                <a href="mailto:info@neotech.com">
+                                    pixelworld@gmail.com
+                                </a>
+                            </p>
+
+                        </article>
+
+                        <article class="tarjeta-contacto">
+
+                            <h3>Horario de atención</h3>
+
+                            <p>
+                                Lunes a viernes:
+                                8:00 a. m. a 6:00 p. m.
+                            </p>
+
+                            <p>
+                                Sábados:
+                                9:00 a. m. a 3:00 p. m.
+                            </p>
+
+                            <p>
+                                Domingos:
+                                Cerrado.
+                            </p>
+
+                        </article>
+
+                    </section>
+
+                    <article class="panel-formulario">
+
+                        <div class="titulo-seccion">
+
+                            <p class="subtitulo">
+                                Envíanos un mensaje
+                            </p>
+
+                            <h2>Formulario de contacto</h2>
+
+                        </div>
+
+                        <form
+                            id="formulario-contacto"
+                            class="formulario"
+                            novalidate
+                        >
+
+                            <div class="grupo-formulario">
+
+                                <label for="nombre-contacto">
+                                    Nombre
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="nombre-contacto"
+                                    name="nombre"
+                                    placeholder="Escribe tu nombre completo"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                                <small
+                                    id="error-nombre-contacto"
+                                    class="mensaje-error"
+                                ></small>
+
+                            </div>
+
+                            <div class="grupo-formulario">
+
+                                <label for="correo-contacto">
+                                    Correo electrónico
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="correo-contacto"
+                                    name="correo"
+                                    placeholder="nombre@correo.com"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                                <small
+                                    id="error-correo-contacto"
+                                    class="mensaje-error"
+                                ></small>
+
+                            </div>
+
+                            <div class="grupo-formulario">
+
+                                <label for="asunto-contacto">
+                                    Asunto
+                                </label>
+
+                                <input
+                                    type="text"
+                                    id="asunto-contacto"
+                                    name="asunto"
+                                    placeholder="Escribe el asunto de la consulta"
+                                    required
+                                >
+
+                                <small
+                                    id="error-asunto-contacto"
+                                    class="mensaje-error"
+                                ></small>
+
+                            </div>
+
+                            <div class="grupo-formulario">
+
+                                <label for="mensaje-contacto">
+                                    Mensaje
+                                </label>
+
+                                <textarea
+                                    id="mensaje-contacto"
+                                    name="mensaje"
+                                    rows="7"
+                                    minlength="20"
+                                    placeholder="Escribe tu consulta con al menos 20 caracteres"
+                                    required
+                                ></textarea>
+
+                                <div class="informacion-campo">
+
+                                    <small>
+                                        Mínimo 20 caracteres.
+                                    </small>
+
+                                    <small id="contador-mensaje">
+                                        0 caracteres
+                                    </small>
+
+                                </div>
+
+                                <small
+                                    id="error-mensaje-contacto"
+                                    class="mensaje-error"
+                                ></small>
+
+                            </div>
+
+                            <div class="acciones-formulario">
+
+                                <button
+                                    type="submit"
+                                    id="boton-enviar-contacto"
+                                    class="boton boton-principal"
+                                >
+                                    Enviar consulta
+                                </button>
+
+                                <button
+                                    type="reset"
+                                    id="boton-limpiar-contacto"
+                                    class="boton boton-secundario"
+                                >
+                                    Limpiar formulario
+                                </button>
+
+                            </div>
+
+                            <div
+                                id="mensaje-contacto-registrado"
+                                class="mensaje-exito"
+                                role="status"
+                                hidden
+                            >
+                                La consulta fue registrada correctamente.
+                            </div>
+
+                        </form>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+
+        <div class="contenedor pie-contenido">
+
+            <section>
+
+                <h2 class="nombre-pie">
+                    PixelWorld
+                </h2>
+
+                <p>
+                    Soluciones tecnológicas para estudiantes,
+                    profesionales y empresas.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>Navegación</h2>
+
+                <ul class="enlaces-pie">
+
+                    <li>
+                        <a href="index.html">Inicio</a>
+                    </li>
+
+                    <li>
+                        <a href="productos.html">Productos</a>
+                    </li>
+
+                    <li>
+                        <a href="pedidos.html">Pedidos</a>
+                    </li>
+
+                    <li>
+                        <a href="clientes.html">Clientes</a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">Contacto</a>
+                    </li>
+
+                </ul>
+
+            </section>
+
+            <section>
+
+                <h2>Información</h2>
+
+                <p>Correo: pixelworld@gmail.com</p>-
+
+                <p>Teléfono: 8754-2637</p>
+
+                <p>Cañas, Guanacaste, Costa Rica</p>
+
+
+            </section>
+
+        </div>
+
+        <div class="derechos">
+
+            <p>
+                &copy; 2026 PixelWorld. Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="contacto.js"></script>
+
+</body>
+
+</html>

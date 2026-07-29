@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "codigo": "TEC-001",
+    "nombre": "Computadora portátil MacBook Pro",
+    "categoria": "Computadoras",
+    "marca": "Apple",
+    "descripcion": "Computadora portátil diseñada para estudiantes y profesionales que necesitan buen rendimiento para estudiar, trabajar y realizar videollamadas.",
+    "precio": 475000,
+    "existencia": 8,
+    "imagen": "macbook.webp",
+    "destacado": true,
+    "caracteristicas": [
+      "Procesador de ocho núcleos",
+      "Memoria RAM de 16 GB",
+      "Unidad SSD de 512 GB",
+      "Pantalla de 15.6 pulgadas"
+    ]
+  },
+  {
+    "id": 2,
+    "codigo": "TEC-002",
+    "nombre": "Computadora de escritorio HP One Pro",
+    "categoria": "Computadoras",
+    "marca": "HP",
+    "descripcion": "Computadora de escritorio con alto rendimiento para tareas de oficina, programación, edición multimedia y entretenimiento.",
+    "precio": 625000,
+    "existencia": 5,
+    "imagen": "hppro.webp",
+    "destacado": true,
+    "caracteristicas": [
+      "Procesador de diez núcleos",
+      "Memoria RAM de 32 GB",
+      "Unidad SSD de 1 TB",
+      "Tarjeta gráfica dedicada de 8 GB"
+    ]
+  },
+  {
+    "id": 3,
+    "codigo": "TEC-003",
+    "nombre": "Monitor Xiaomi de 27 pulgadas",
+    "categoria": "Periféricos",
+    "marca": "Xiaomi",
+    "descripcion": "Monitor de alta resolución ideal para trabajo, diseño, programación, videojuegos y consumo de contenido multimedia.",
+    "precio": 165000,
+    "existencia": 12,
+    "imagen": "monitor.jpg",
+    "destacado": true,
+    "caracteristicas": [
+      "Pantalla LED de 27 pulgadas",
+      "Resolución de 2560 por 1440 píxeles",
+      "Frecuencia de actualización de 144 Hz",
+      "Entradas HDMI y DisplayPort"
+    ]
+  },
+  {
+    "id": 4,
+    "codigo": "TEC-004",
+    "nombre": "Teclado mecánico Logitech",
+    "categoria": "Periféricos",
+    "marca": "Logitech",
+    "descripcion": "Teclado mecánico resistente con iluminación ajustable, diseñado para escritura, programación y videojuegos.",
+    "precio": 48500,
+    "existencia": 20,
+    "imagen": "teclado.webp",
+    "destacado": false,
+    "caracteristicas": [
+      "Interruptores mecánicos",
+      "Iluminación RGB configurable",
+      "Conexión mediante cable USB",
+      "Teclas multimedia"
+    ]
+  },
+  {
+    "id": 5,
+    "codigo": "TEC-005",
+    "nombre": "Mouse inalámbrico HP",
+    "categoria": "Periféricos",
+    "marca": "HP",
+    "descripcion": "Mouse inalámbrico ergonómico y preciso para trabajo diario, estudio y entretenimiento.",
+    "precio": 22500,
+    "existencia": 25,
+    "imagen": "mouse.webp",
+    "destacado": false,
+    "caracteristicas": [
+      "Conexión inalámbrica de 2.4 GHz",
+      "Sensor óptico ajustable",
+      "Diseño ergonómico",
+      "Batería recargable"
+    ]
+  },
+  {
+    "id": 6,
+    "codigo": "TEC-006",
+    "nombre": "Unidad SSD SanDisk de 1 TB",
+    "categoria": "Almacenamiento",
+    "marca": "SanDisk",
+    "descripcion": "Unidad de almacenamiento SSD de alta velocidad para mejorar el rendimiento del equipo y reducir los tiempos de carga.",
+    "precio": 59000,
+    "existencia": 18,
+    "imagen": "ssd.jpg",
+    "destacado": true,
+    "caracteristicas": [
+      "Capacidad de almacenamiento de 1 TB",
+      "Formato de 2.5 pulgadas",
+      "Interfaz SATA III",
+      "Velocidad de lectura de hasta 550 MB por segundo"
+    ]
+  },
+  {
+    "id": 7,
+    "codigo": "TEC-007",
+    "nombre": "Disco duro portátil Toshiba de 2 TB",
+    "categoria": "Almacenamiento",
+    "marca": "Toshiba",
+    "descripcion": "Disco duro portátil para almacenar documentos, fotografías, videos, respaldos y proyectos personales.",
+    "precio": 72500,
+    "existencia": 10,
+    "imagen": "disco.webp",
+    "destacado": false,
+    "caracteristicas": [
+      "Capacidad de almacenamiento de 2 TB",
+      "Conexión USB 3.0",
+      "Diseño compacto",
+      "Compatible con Windows y macOS"
+    ]
+  },
+  {
+    "id": 8,
+    "codigo": "TEC-008",
+    "nombre": "Memoria RAM Kingston de 16 GB",
+    "categoria": "Componentes",
+    "marca": "Kingston",
+    "descripcion": "Módulo de memoria RAM para mejorar el rendimiento de computadoras de escritorio en tareas exigentes.",
+    "precio": 42000,
+    "existencia": 16,
+    "imagen": "ram.jpg",
+    "destacado": false,
+    "caracteristicas": [
+      "Capacidad de 16 GB",
+      "Tecnología DDR4",
+      "Frecuencia de 3200 MHz",
+      "Disipador de calor integrado"
+    ]
+  },
+  {
+    "id": 9,
+    "codigo": "TEC-009",
+    "nombre": "Tarjeta gráfica NVIDIA de 8 GB",
+    "categoria": "Componentes",
+    "marca": "NVIDIA",
+    "descripcion": "Tarjeta gráfica dedicada para videojuegos, modelado tridimensional, edición de video y diseño digital.",
+    "precio": 285000,
+    "existencia": 4,
+    "imagen": "grafica.webp",
+    "destacado": true,
+    "caracteristicas": [
+      "Memoria gráfica de 8 GB",
+      "Sistema de ventilación doble",
+      "Compatibilidad con resolución 4K",
+      "Salidas HDMI y DisplayPort"
+    ]
+  },
+  {
+    "id": 10,
+    "codigo": "TEC-010",
+    "nombre": "Audífonos inalámbricos Sony",
+    "categoria": "Accesorios",
+    "marca": "Sony",
+    "descripcion": "Audífonos inalámbricos con sonido envolvente y micrófono integrado para llamadas, clases y entretenimiento.",
+    "precio": 39500,
+    "existencia": 14,
+    "imagen": "audi.webp",
+    "destacado": true,
+    "caracteristicas": [
+      "Conexión Bluetooth",
+      "Micrófono integrado",
+      "Batería de hasta 20 horas",
+      "Almohadillas acolchadas"
+    ]
+  },
+  {
+    "id": 11,
+    "codigo": "TEC-011",
+    "nombre": "Cámara web Logitech Full HD",
+    "categoria": "Accesorios",
+    "marca": "Logitech",
+    "descripcion": "Cámara web de alta definición para videollamadas, reuniones virtuales, clases en línea y transmisiones.",
+    "precio": 33500,
+    "existencia": 9,
+    "imagen": "camara.webp",
+    "destacado": false,
+    "caracteristicas": [
+      "Resolución Full HD",
+      "Micrófono integrado",
+      "Enfoque automático",
+      "Conexión USB"
+    ]
+  },
+  {
+    "id": 12,
+    "codigo": "TEC-012",
+    "nombre": "Base refrigerante Jaltech",
+    "categoria": "Accesorios",
+    "marca": "Jaltech",
+    "descripcion": "Base refrigerante para computadora portátil, diseñada para reducir la temperatura durante sesiones prolongadas de uso.",
+    "precio": 28000,
+    "existencia": 0,
+    "imagen": "base.webp",
+    "destacado": false,
+    "caracteristicas": [
+      "Cinco ventiladores integrados",
+      "Iluminación LED",
+      "Altura ajustable",
+      "Compatible con portátiles de hasta 17 pulgadas"
+    ]
+  }
+]

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Catálogo de computadoras, periféricos, componentes y accesorios tecnológicos de PixelWorld."
+    >
+
+    <meta
+        name="author"
+        content="PixelWorld"
+    >
+
+    <title>Catálogo de productos | NeoTech</title>
+
+    <link
+        rel="stylesheet"
+        href="estilos.css"
+    >
+</head>
+
+<body>
+
+    <header class="encabezado">
+
+        <div class="contenedor encabezado-contenido">
+
+            <a
+                href="index.html"
+                class="marca"
+                aria-label="Ir a la página de inicio"
+            >
+
+                <img
+                    src="logopixel.jpg"
+                    alt="Logo de la empresa PixelWorld"
+                    class="logo"
+                >
+
+                <span class="nombre-empresa">
+                    PixelWorld
+                </span>
+
+            </a>
+
+            <nav
+                class="navegacion"
+                aria-label="Navegación principal"
+            >
+
+                <ul class="menu">
+
+                    <li>
+                        <a href="index.html">
+                            Inicio
+                        </a>
+                    </li>
+
+                    <li>
+                        <a
+                            href="productos.html"
+                            class="activo"
+                        >
+                            Productos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="pedidos.html">
+                            Pedidos
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="clientes.html">
+                            Clientes
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">
+                            Contacto
+                        </a>
+                    </li>
+
+                </ul>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <section class="encabezado-pagina">
+
+            <div class="contenedor">
+
+                <article>
+
+                    <p class="subtitulo">
+                        Catálogo tecnológico
+                    </p>
+
+                    <h1>Nuestros productos</h1>
+
+                    <p>
+                        Explora nuestra selección de computadoras, periféricos,
+                        componentes y accesorios tecnológicos.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="seccion catalogo">
+
+            <div class="contenedor">
+
+                <article class="panel-filtros">
+
+                    <h2 class="titulo-filtros">
+                        Buscar y filtrar productos
+                    </h2>
+
+                    <div class="grupo-filtro">
+
+                        <label for="buscar-producto">
+                            Buscar producto
+                        </label>
+
+                        <input
+                            type="search"
+                            id="buscar-producto"
+                            name="buscar-producto"
+                            placeholder="Escribe el nombre del producto"
+                        >
+
+                    </div>
+
+                    <div class="grupo-filtro">
+
+                        <label for="filtro-categoria">
+                            Categoría
+                        </label>
+
+                        <select
+                            id="filtro-categoria"
+                            name="filtro-categoria"
+                        >
+
+                            <option value="todas">
+                                Todas las categorías
+                            </option>
+
+                            <option value="computadoras">
+                                Computadoras
+                            </option>
+
+                            <option value="perifericos">
+                                Periféricos
+                            </option>
+
+                            <option value="componentes">
+                                Componentes
+                            </option>
+
+                            <option value="accesorios">
+                                Accesorios
+                            </option>
+
+                            <option value="almacenamiento">
+                                Almacenamiento
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="grupo-filtro">
+
+                        <label for="filtro-disponibilidad">
+                            Disponibilidad
+                        </label>
+
+                        <select
+                            id="filtro-disponibilidad"
+                            name="filtro-disponibilidad"
+                        >
+
+                            <option value="todos">
+                                Todos los productos
+                            </option>
+
+                            <option value="disponible">
+                                Disponible
+                            </option>
+
+                            <option value="agotado">
+                                Agotado
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="grupo-filtro">
+
+                        <label for="orden-productos">
+                            Ordenar por
+                        </label>
+
+                        <select
+                            id="orden-productos"
+                            name="orden-productos"
+                        >
+
+                            <option value="precio-menor">
+                                Precio menor a mayor
+                            </option>
+
+                            <option value="precio-mayor">
+                                Precio mayor a menor
+                            </option>
+
+                            <option value="nombre-az">
+                                Nombre de A a Z
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </article>
+
+                <div class="informacion-resultados">
+
+                    <p
+                        id="cantidad-resultados"
+                        aria-live="polite"
+                    >
+                        Productos encontrados: 0
+                    </p>
+
+                </div>
+
+                <section
+                    id="contenedor-productos"
+                    class="contenedor-productos"
+                    aria-label="Lista de productos"
+                >
+
+                    <article class="mensaje-contenido">
+
+                        <h2>Productos disponibles</h2>
+
+                        <p class="mensaje-carga">
+                            Los productos se mostrarán aquí.
+                        </p>
+
+                    </article>
+
+                </section>
+
+                <article
+                    id="mensaje-sin-resultados"
+                    class="mensaje-sin-resultados"
+                    hidden
+                >
+
+                    <h2>No se encontraron productos</h2>
+
+                    <p>
+                        Intenta cambiar los filtros o escribir otro nombre.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="pie-pagina">
+
+        <div class="contenedor pie-contenido">
+
+            <section>
+
+                <h2 class="nombre-pie">
+                    PixelWorld
+                </h2>
+
+                <p>
+                    Soluciones tecnológicas para estudiantes,
+                    profesionales y empresas.
+                </p>
+
+            </section>
+
+            <section>
+
+                <h2>Navegación</h2>
+
+                <ul class="enlaces-pie">
+
+                    <li>
+                        <a href="index.html">Inicio</a>
+                    </li>
+
+                    <li>
+                        <a href="productos.html">Productos</a>
+                    </li>
+
+                    <li>
+                        <a href="pedidos.html">Pedidos</a>
+                    </li>
+
+                    <li>
+                        <a href="clientes.html">Clientes</a>
+                    </li>
+
+                    <li>
+                        <a href="contacto.html">Contacto</a>
+                    </li>
+
+                </ul>
+
+            </section>
+
+            <section>
+
+                <h2>Información</h2>
+
+                <p>Correo: pixelworld@gmail.com</p>-
+
+                <p>Teléfono: 8754-2637</p>
+
+                <p>Cañas, Guanacaste, Costa Rica</p>
+
+            </section>
+
+        </div>
+
+        <div class="derechos">
+
+            <p>
+                &copy; PixelWorld. Todos los derechos reservados.
+            </p>
+
+        </div>
+
+    </footer>
+
+    <script src="productos.js"></script>
+
+</body>
+
+</html>
